@@ -1,0 +1,2 @@
+# -Predicting-Mitigating-Online-Checkout-Abandonment-in-E-Commerce-Using-AI-
+Built an ML/DL model to predict online checkout abandonment using a 5,000-session e commerce dataset. Applied preprocessing, feature engineering, and SMOTE for imbalance, tested  models like Logistic Regression, Decision Tree, CatBoost, DNN, and LSTM, with CatBoost  performing best.    Used SHAP and LIME for AI explainability 
